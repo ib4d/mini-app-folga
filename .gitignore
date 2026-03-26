@@ -1,0 +1,42 @@
+# .gitignore - MiniApp Folga
+
+# Python & System
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+.venv
+env/
+venv/
+ENV/
+*.log
+*.tmp
+.streamlit/
+
+# Project Specific
+python/
+python_old/
+python-3.10.11.zip
+tesseract/tesseract_installer.exe_old
+tesseract/*
+!tesseract/.gitkeep
+
+# Data & Config
+Base_Candidatos_Folga.xlsx
+uploads/
+output/
+!uploads/.gitkeep
+!output/.gitkeep
+
+# Logs/Debug
+streamlit_debug.txt
+streamlit_debug_v2.txt
+streamlit_err.txt
+streamlit_output.txt
+run_app_logs.txt
+
+# OS/IDEs
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
